@@ -1,6 +1,6 @@
 # Real Estate Finance Jobs
 
-**229 open roles at 93 employers** · updated December 22, 2026
+**229 open roles at 93 employers** · updated December 23, 2026
 
 Acquisitions, debt, capital markets, development and asset management roles at real estate investors, REITs, lenders and brokers.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Marcus & Millichap (30), Brookfield Properties (9), JPMorgan Chase (9), JLL (7), Cushman & Wakefield (6), Bank of America (6), Healthpeak (5), Truist Securities (5)
 
-**50 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs).
+**49 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs).
 
@@ -78,7 +78,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Portfolio Administration Associate Manager | Weehawken | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
 | *Members only* | Underwriting & Portfolio Management, Commercail Real Estate | New York | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
 | *Members only* | Associate, Equity (Multifamily) | Dallas | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
-| *Members only* | 2028 Summer Analyst - Park Hill Real Estate | New York | 2028 Summer Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) | 2028 Summer Analyst - Park Hill Real Estate | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-park-hill-real-estate-8d7975c?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) | Senior Associate, Financial Planning & Analysis - Real Assets | New York | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ares-management-senior-associate-financial-planning-analysis-real-assets-502d026?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
 | Greystone | Underwriting Analyst | Warrenton | 0-2 yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/greystone-underwriting-analyst-3cf0909?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
 | Newmark | Sr. Associate-Portfolio Manager | Lower Gwynedd | 3+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/newmark-sr-associate-portfolio-manager-ce66942?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs) |
