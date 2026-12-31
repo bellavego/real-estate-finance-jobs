@@ -2,13 +2,11 @@
 
 **[Which real estate jobs need no experience?](https://www.bellavego.com/answers/real-estate-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.answer)** As of December 31, 2026, BellAveGo lists 222 real estate roles we read as entry-level at 77 employers.
 
-Acquisitions, debt, capital markets, development and asset management roles at real estate investors, REITs, lenders and brokers.
+Commercial real estate jobs in acquisitions, debt, capital markets, development and asset management at real estate investors, REITs, lenders and brokers.
 
-**326 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-search).
+**326 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (47)](#first-jobs-0-2-years-47) · [Internships and summer programs (104)](#internships-and-summer-programs-104) · [2-5 years (118)](#2-5-years-118) · [6+ years and senior titles (57)](#6-years-and-senior-titles-57) · [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-account). 11 on this list are that new today: [see the titles](#new-in-the-last-3-days-11).
 
 **Closing in the next 14 days (9 jobs)**
 
@@ -19,6 +17,8 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (47
 - **Jan 13** · [Multifamily Intern](https://www.bellavego.com/jobs/connecticut-housing-finance-authority-multifamily-intern-12fa631?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-closing) · Connecticut Housing Finance Authority · Rocky Hill, CT
 - [More closing dates](#more-closing-dates)
 
+Jump to: [First jobs, 0-2 years (47)](#first-jobs-0-2-years-47) · [Internships and summer programs (104)](#internships-and-summer-programs-104) · [2-5 years (118)](#2-5-years-118) · [6+ years and senior titles (57)](#6-years-and-senior-titles-57) · [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+
 **Newest free jobs**
 
 - [Prometheus Summer Internship - Asset Management](https://www.bellavego.com/jobs/prometheus-real-estate-group-prometheus-summer-internship-asset-management-d278d0c?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-free) · Prometheus Real Estate Group · San Mateo, CA · posted Dec 28
@@ -27,15 +27,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (47
 - [Intern, Logistics](https://www.bellavego.com/jobs/brookfield-properties-intern-logistics-a316859?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-free) · Brookfield Properties · Los Angeles, Chicago, New York +2 · posted Dec 26
 - [Intern, Real Estate Development](https://www.bellavego.com/jobs/invitation-homes-intern-real-estate-development-b35ca07?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-free) · Invitation Homes · Atlanta, GA · posted Dec 23
 
-**A free account opens 11 newer jobs now** (first jobs, 0-2 years: 1; internships and summer programs: 4; 2-5 years: 2; 6+ years and senior titles: 4), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/real-estate?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-11). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level)
 
 **409 open postings from 143 employers on our board** (337 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** JLL (18), Brookfield Properties (11), PulteGroup (11), Colliers (9), Cushman & Wakefield (8), JPMorgan Chase (6). 254 postings state pay and 36 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -447,4 +445,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/real-estate-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/real-estate-finance-jobs/issues/new).
