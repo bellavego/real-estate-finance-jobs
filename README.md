@@ -24,15 +24,9 @@ Jump to: [First jobs, 0-2 years (47)](#first-jobs-0-2-years-47) · [Internships 
 - [Analyst, Transactions](https://www.bellavego.com/jobs/link-logistics-analyst-transactions-3863f70?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-free) · Link Logistics · Fort Washington, PA · 3+ yrs · posted Dec 27
 - [Senior Associate, Asset Management](https://www.bellavego.com/jobs/brookfield-properties-senior-associate-asset-management-52162ed?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.top-free) · Brookfield Properties · Atlanta, GA · 5+ yrs · posted Dec 25
 
-**Closest lists:** [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level)
+**Closest lists:** [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs)
 
 **[Which real estate jobs need no experience?](https://www.bellavego.com/answers/real-estate-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.answer)** As of December 31, 2026, BellAveGo lists 222 real estate roles we read as entry-level at 77 employers.
-
-**409 open postings from 143 employers on our board** (336 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** JLL (18), Brookfield Properties (11), PulteGroup (11), Colliers (9), Cushman & Wakefield (8), JPMorgan Chase (6). 254 postings state pay and 35 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -411,6 +405,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | CRE Multifamily Relationship Manager - VP/SVP | New York, NY | 12+ yrs | [Opens Jan 2](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=4fcddb1&utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked-trial) |
 | CRE Relationship Manager - Associate/Junior VP | Miami, FL | 6+ yrs | [Opens Jan 2](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=4cdbece&utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked-trial) |
 | Underwriting & Portfolio Management Commercial Real Estate | Miami, FL | 9+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=8c800e8&utm_source=github&utm_medium=list&utm_campaign=real-estate-finance-jobs&utm_content=real-estate-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**409 open postings from 143 employers on our board** (336 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** JLL (18), Brookfield Properties (11), PulteGroup (11), Colliers (9), Cushman & Wakefield (8), JPMorgan Chase (6). 254 postings state pay and 35 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/real-estate-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
